@@ -9,7 +9,26 @@
   <link href="https://leay.net/feed.xml" rel="self"/>
   <rights>All rights reserved 2026, hqweay</rights>
   <title>养恐龙</title>
-  <updated>2026-11-08T18:03:08.000Z</updated>
+  <updated>2026-12-21T16:37:08.000Z</updated>
+  <entry>
+    <author>
+      <name>hqweay</name>
+    </author>
+    <category term="笔记软件" scheme="https://leay.net/tags/%E7%AC%94%E8%AE%B0%E8%BD%AF%E4%BB%B6/"/>
+    <category term="Qua" scheme="https://leay.net/tags/Qua/"/>
+    <content>
+      <![CDATA[<p>得益于<a href="https://github.com/SaXz2">Sa佬</a>的帮助，Qua现在有了非常大的进步。漂亮的主题、AI 的接入、大量 bug fix 以及交互上的优化。</p><p><img src="https://raw.githubusercontent.com/hqweay/picbed/master/img/image-838xrth5fgzk6.avif" alt="" /></p><p><img src="https://raw.githubusercontent.com/hqweay/picbed/master/img/image-m1pkcps38h3h3.avif" alt="" /></p><p><img src="https://raw.githubusercontent.com/hqweay/picbed/master/img/image-yx3m97rf6mnzx.avif" alt="" /></p>]]>
+    </content>
+    <id>https://leay.net/progress-on-qua-phase-dual-chain-notes-62357/</id>
+    <link href="https://leay.net/progress-on-qua-phase-dual-chain-notes-62357/"/>
+    <published>2026-12-21T16:37:02.000Z</published>
+    <summary>
+      <![CDATA[<p>得益于<a href="https://github.com/SaXz2">Sa佬</a>的帮助，Qua现在有了非常大的进步。漂亮的主题、AI 的接入、大量 bug fix 以及交互上的优化。</p>
+<p><img src="https://raw.githubuserc]]>
+    </summary>
+    <title>Qua 相 双链笔记的进展</title>
+    <updated>2026-12-21T16:37:08.000Z</updated>
+  </entry>
   <entry>
     <author>
       <name>hqweay</name>
@@ -56,8 +75,8 @@
     <author>
       <name>hqweay</name>
     </author>
-    <category term="杂文" scheme="https://leay.net/tags/%E6%9D%82%E6%96%87/"/>
     <category term="游戏" scheme="https://leay.net/tags/%E6%B8%B8%E6%88%8F/"/>
+    <category term="杂文" scheme="https://leay.net/tags/%E6%9D%82%E6%96%87/"/>
     <content>
       <![CDATA[<p>游戏里有「空气墙」的概念，通过限制玩家的操作来维持游戏的正常运行。</p><p>玩家会对「空气墙」反感，而「墙」说起来也不过一个水平轴方向的概念——几乎不会有玩家会对垂直轴方向上不了天、下不了地有什么意见。</p><p>这是怎么回事呢？</p><p>很简单。产品的设计要符合用户「生活」中的直觉——生活中我能往那走，你却用空气墙把我挡住。</p><p>负面体验。</p><p>这种「直觉」也是被训练出来的。</p><p>一个10年后出生的小孩面对屏幕的第一直觉是用手去触碰点击——这对在这之前出生的人来说并没有那么「直觉」。</p><p>一款游戏、一款产品要做的，就是引导用户在产品内部形成这种直觉。</p><p>游戏里的一个问号；软件里的一个「点击订阅！」按钮。强信号的引导。</p><p>《超级玛丽》通过放置金币让玩家产生按金币路线行走的冲动；一个网页通过排版让用户的视觉自然浏览信息。自然的引导。</p><p><img src="https://raw.githubusercontent.com/hqweay/picbed/master/img/48534DD9-3311-46AB-8BE8-E2090948204D_1_105_c-mc305p22xqbb3.avif" alt="" /></p><p>产品需要设计一套机制而非限制；如果有限制，需要包装成机制。</p><p>所以<a href="https://flomoapp.com/">flomo · 浮墨笔记</a>的极简需要<a href="https://help.flomoapp.com/thinking/start.html">一整套笔记方法论</a>来背书，或者说训练用户，或者说给用户做心理按摩。</p><p>用户的「直觉」往往和现实并不完全一致。</p><p>比方游戏里玩家看到「90%的概率」，心理预期几乎都是「几乎每次都能得手」。而如果连续两次没触发，就会觉得游戏出 bug 了。</p><p>「屏幕往上划就能获得新的刺激」——短视频的工作机制。</p><p>游戏需要迎合用户；软件呢？一款产品呢？</p><p>手机提供限制用户屏幕使用时长的功能；烟盒上提示「吸烟有害健康」；短视频刷到提示早点休息的广告。</p><p>然而这些手段几乎无效。手机不会真的想让你停止使用，如果一款手机真的做了限制，那你会换另一款。</p><p>伟大的产品不能只看留存率。</p>]]>
     </content>
@@ -174,23 +193,5 @@
     </summary>
     <title>浏览器插件——顺手：会看场合的网页工具</title>
     <updated>2026-09-13T07:43:14.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>hqweay</name>
-    </author>
-    <category term="细碎" scheme="https://leay.net/tags/%E7%BB%86%E7%A2%8E/"/>
-    <content>
-      <![CDATA[<blockquote><p>标题取自：<a href="https://music.163.com/song?id=3312263543&amp;uct2=U2FsdGVkX18Cf/r+QBWMQdr9baWsyF3b3PQelTooin8=">恐龙的时代还是结束了（Intro） - WaytheDinoScream - 单曲 - 网易云音乐</a></p></blockquote><p>城市是一张忘记关闭的屏幕<br />灯沿着山一直亮<br />车在房子里走<br />凌晨的恐龙穿过高架桥</p>]]>
-    </content>
-    <id>https://leay.net/the-age-of-the-dinosaurs-is-over-57823/</id>
-    <link href="https://leay.net/the-age-of-the-dinosaurs-is-over-57823/"/>
-    <published>2026-09-06T15:57:06.000Z</published>
-    <summary>
-      <![CDATA[<blockquote>
-<p>标题取自：<a href="https://music.163.com/song?id=3312263543&amp;uct2=U2FsdGVkX18Cf/r+QBWMQdr9baWsyF3b3PQelTooin8=">恐龙的时代还是结束了（Int]]>
-    </summary>
-    <title>恐龙的时代还是结束了</title>
-    <updated>2026-09-07T12:16:00.000Z</updated>
   </entry>
 </feed>
